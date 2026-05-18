@@ -1,0 +1,12 @@
+{
+  "name": "stellarrwa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source, composable toolkit for issuing, managing, and trading compliant real-world assets on Stellar",
+  "scripts": {
+    "dev": "cd frontend && npm run dev & cd ../backend && npm run dev",
+    "build": "cd frontend && npm run build && cd ../backend && npm run build",
+    "lint": "cd frontend && npm run lint",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install && cd ../docs && npm install"
+  }
+}
